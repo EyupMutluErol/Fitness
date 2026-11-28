@@ -1,10 +1,10 @@
-# Proje: Spor Salonu Yönetim ve Randevu Sistemi
+# Proje: Spor Salonu YÃ¶netim ve Randevu Sistemi
 
-**Ders:** WEB PROGRAMLAMA DERSİ PROJE ÖDEVİ (2025-2026 GÜZ DÖNEMİ)
+**Ders:** WEB PROGRAMLAMA DERSÄ° PROJE Ã–DEVÄ° (2025-2026 GÃœZ DÃ–NEMÄ°)
 
-Bu proje, ASP.NET Core MVC kullanılarak geliştirilen bir spor salonu (Fitness Center) yönetim sistemidir. Sistemin amacı, üyelerin randevu almasını, antrenörlerin yönetimini ve yapay zeka tabanlı egzersiz önerilerini yönetmektir.
+Bu proje, ASP.NET Core MVC kullanÄ±larak geliÅŸtirilen bir spor salonu (Fitness Center) yÃ¶netim sistemidir. Sistemin amacÄ±, Ã¼yelerin randevu almasÄ±nÄ±, antrenÃ¶rlerin yÃ¶netimini ve yapay zeka tabanlÄ± egzersiz Ã¶nerilerini yÃ¶netmektir.
 
-**Kullanılan Teknolojiler:**
+**KullanÄ±lan Teknolojiler:**
 * ASP.NET Core MVC
 * Entity Framework Core
 * SQL Server / PostgreSQL
